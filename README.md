@@ -141,7 +141,7 @@ Below are the most popular platforms for Smart TV. The full list is [here](https
 
 ## Other Lists
 
-* [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) <sub><img src="https://img.shields.io/github/stars/tolgakurtuluss/awesome-webos?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tolgakurtuluss/awesome-webos?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A curated list of resources for webOS.
+* [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) <sub><img src="https://img.shields.io/github/stars/tolgakurtuluss/awesome-webos?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tolgakurtuluss/awesome-webos?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A curated list of 140+ apps, launchers, rooting tools and guides for LG webOS TVs, with a Homebrew Channel app catalog rebuilt every week.
 * [awesome-smarttv](https://github.com/linuxenko/awesome-smarttv) <sub><img src="https://img.shields.io/github/stars/linuxenko/awesome-smarttv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/linuxenko/awesome-smarttv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Another list of Smart TV resources. Discovered after this one was already done :roll_eyes:.
 
 ## Contribute
