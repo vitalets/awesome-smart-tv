@@ -130,6 +130,7 @@ Below are the most popular platforms for Smart TV. The full list is [here](https
 * [Suitest](https://suite.st) - Test automation solution for Smart TVs, gaming consoles, streaming sticks etc.
 * [stb-tester](https://github.com/stb-tester/stb-tester) <sub><img src="https://img.shields.io/github/stars/stb-tester/stb-tester?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/stb-tester/stb-tester?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Automated User Interface Testing for Set-Top Boxes & Smart TVs (python).
 * [Optics](https://github.com/mozarkai/optics-framework) <sub><img src="https://img.shields.io/github/stars/mozarkai/optics-framework?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/mozarkai/optics-framework?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Test automation for Android TV, Samsung Tizen and LG webOS apps through Appium, with tests written as CSV or YAML steps that press remote-control keys and check the screen by text, OCR or image. Also runs on Android, iOS and web (python).
+* [VibeView](https://vibeview.io) - Test TV apps on real Samsung (Tizen), LG (webOS) and Roku TVs and on Apple TV and Android TV simulators from a browser, with a remote, logs and plain-English tests.
 
 ## Misc
 * [LIRC](http://lirc.org) - A package that allows you to decode and send infra-red signals of many (but not all) commonly used remote controls.
